@@ -139,7 +139,7 @@ input[type='checkbox'] { width: 24px; height: 24px; flex: none; accent-color: va
 .toast { position: fixed; z-index: 20; left: 20px; right: 20px; margin: 0 auto; max-width: 480px; bottom: calc(92px + env(safe-area-inset-bottom)); background: var(--ink); color: var(--bg); padding: 13px 16px; border-radius: 8px; font-size: 15px; font-weight: 550; opacity: 0; transform: translateY(10px); transition: 0.18s; pointer-events: none; }
 .toast[data-on='true'] { opacity: 1; transform: none; }
 .empty { min-height: 86vh; display: flex; flex-direction: column; justify-content: center; gap: 12px; } .empty h1 { font-size: 38px; font-weight: 700; font-stretch: 84%; line-height: 1.1; } .empty p { color: var(--muted); margin-bottom: 10px; } .empty .ghost { margin-top: 0; } .empty .link { text-align: center; }
-.empty svg { width: calc(100% + 40px); margin: 0 -20px 20px; } .empty .ln { stroke-width: 3; }
+.empty > svg { width: calc(100% + 40px); margin: 0 -20px 20px; } .empty .ln { stroke-width: 3; }
 .reading { padding: 40px 0; }
 details { margin-top: 20px; font-size: 14px; color: var(--muted); } summary { min-height: 44px; line-height: 44px; } pre { white-space: pre-wrap; font-size: 12px; overflow-wrap: anywhere; }
 .guide p, .guide li { font-size: 15px; margin-top: 10px; } .guide h3 { font-size: 17px; margin-top: 28px; } .guide ol { padding-left: 22px; } .guide code { background: var(--raise); padding: 1px 5px; border-radius: 4px; font-size: 13.5px; }

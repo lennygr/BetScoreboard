@@ -6,7 +6,7 @@ const BG = '#16232D';
 export default defineConfig({
   // percorsi relativi: funziona in qualsiasi cartella o dominio
   base: './',
-  define: { __APP_VERSION__: JSON.stringify('1.1.0') },
+  define: { __APP_VERSION__: JSON.stringify('1.1.1') },
   build: { target: ['safari16', 'es2022'], sourcemap: false },
   plugins: [
     react(),
